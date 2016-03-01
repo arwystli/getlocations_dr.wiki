@@ -106,3 +106,15 @@ If you need to do geocoding serverside there is a helper module <a href="https:/
 
 The <a href="http://drupal.org/project/getdirections">Getdirections</a> module can use <strong>Getlocations Fields</strong> locations
 
+There are other submodules:
+<ul>
+  <li><strong>Getlocations Search</strong> which uses Google Geocoding on entered search terms and shows nearby locations. The search form is fully configurable with options for setting the <strong>Search distance</strong>, <strong>Distance units</strong>, <strong>Number of locations to show </strong> and <strong>Restrict the search to a content type</strong>.</li>
+ <li><strong>Getlocations Blocks</strong> that works in conjunction with Views. It provides dropdowns or autocompletes for Country, Province/State, Town or Postcode. How well it works depends on how large your dataset is.</li>
+ <li><strong>Getlocations Location Taxonomize</strong> which supports <a href="http://drupal.org/project/location_taxonomize">Location Taxonomize</a>. </li>
+<li><strong>Getlocations Feeds</strong> which provides integration with the <a href="http://drupal.org/project/feeds">Feeds</a> module.</li>
+<li><strong>Getlocations Map</strong> which provides a map that can be added to a content type in conjunction with Getlocations_fields, GeoField, Geolocation or Location modules. Useful for when no map is supplied or the map needs to be in a different place within the content type display.</li>
+<li><strong>Getlocations Leaflet</strong> provides support for <a href="http://leafletjs.com/">Leaflet</a> maps</li>
+<li><strong>Getlocations Tools</strong>, a module to provide configuration export/import utilities</li>
+<li><strong>Getlocations GPS</strong>, a module to provide browser supplied geolocation for mobile devices.</li>
+<li>There are modules to provide support for <a href="http://www.mapquest.com/">Mapquest</a>, <a href="http://cloudmade.com/solutions/portals">Cloudmade</a> and  <a href="https://www.mapbox.com/">Mapbox</a> maps.</li>
+</ul>
