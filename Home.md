@@ -1,4 +1,4 @@
-<b>Get Locations</b> is a module designed to work in the [Drupal CMS](https://www.drupal.org/).
+<b>Get Locations</b> is a module designed to work in the [Drupal CMS](https://www.drupal.org/).  
 <b>Get Locations</b> will provide <a href="https://developers.google.com/maps/documentation/javascript/tutorial" title="Google maps API version 3">Google maps API version 3</a> enabled maps on which to display markers of locations found in location-enabled content-types.  
 These can be displayed per node, eg "/getlocations/node/xxx" will display all the locations associated with that node. They can also be displayed per content-type, so if your content-type has a machine name 'venue' you can show them all with "/getlocations/type/venue" and it also supports paths like "/getlocations/user/xxx" and "/getlocations/users" for location-enabled users. These links have their own access permissions so control can be exercised on a per role basis.  
 
