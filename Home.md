@@ -180,12 +180,12 @@ See a <a href="http://test.arwystli.net/getlocations_leaflet_all" title="Getloca
 <li>Marker and shape to distance filter for Google and Leaflet maps.</li>
 <li>Support for the OpenStreetMaps search facility provided by the <a href="https://github.com/geocoder-php/geocoder-js" title="geocoder-js library">geocoder-js library</a></li>
 <li>Support for OpenStreetMaps, OpenCycleMaps, Stamen and Esri maps, as well as allowing developers to add their own maps.</li>
-<li>The <a href="https://www.drupal.org/project/staticmap">Staticmap</a> module now supports Getlocations_fields, see [#1564394]</li>
+<li>The <a href="https://www.drupal.org/project/staticmap">Staticmap</a> module now supports Getlocations_fields</li>
 <li>Support for <a href="http://drupal.org/project/field_group">field_group</a> module's multipage, vertical tab, horizontal tab and accordion features, in Google and Leaflet maps.</li>
 <li>Added <a href="http://www.mapquest.com/">Mapquest</a> support, requires a <a href="http://developer.mapquest.com/web/info/account/app-keys">mapquest</a> license key</li>
 <li>Support for <a href="https://github.com/mlevans/leaflet-hash">leaflet-hash</a></li>
 <li>Added Getlocations_smartip module which provides <a href="http://drupal.org/project/smart_ip">Smart IP</a> module support to maps.</li>
-<li>Support for the <a href="https://www.drupal.org/project/token">Token</a> module, see [#2533122]</li>
+<li>Support for the <a href="https://www.drupal.org/project/token">Token</a> module</li>
 <li>Support for the <a href="https://map.what3words.com/">What3Words</a> service</li>
 <li>Added an option to retain the old Google maps controls, at least until August 2016. It can be found just below the default width and height settings on the config form.</li>
 </ul>
@@ -197,3 +197,16 @@ See a <a href="http://test.arwystli.net/getlocations_leaflet_all" title="Getloca
 </ul>
 
 Development version 7.x-2.x is now available, this is <strong>not</strong> yet suitable for production. This version attempts to use the D7 Entity type concept which in principle should allow Getlocations to work with any Entity type. Needs testing but has all the features of 7.x-1.x.
+
+<strong>Please note </strong>
+If updating to the latest dev or the current stable you will need to run cron or flush cache or Regenerate markers. The marker cache now resides in
+<code>files/getlocations/getlocations_markers.js</code>
+
+<strong>Please note </strong>
+Getlocations javascript global variables have now been wrapped in the Drupal namespace, so<br />
+`getlocations_map` is now accessible as `Drupal.getlocations_map`. The same goes for all the other global variables listed at the start of getlocations.js. The same applies to the getlocations_leaflet global variables. If you have made use of these variables in your own javascript you will need to update your code.
+
+<strong>Please note </strong>
+Do <strong>not</strong> install the Location module or the Geofield or Geolocation modules at the same time as Getlocations_fields, this will not work. The Addressfield module can co-exist with Getlocations_fields but will not be used for geolocating addresses.
+
+If you are upgrading from an earlier version make sure you go to admin/config and save the settings as there may be new features added. Flushing the cache is probably also a good idea.
