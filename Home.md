@@ -15,4 +15,56 @@ For Drupal 7: The <a href="http://drupal.org/project/entity">Entity API</a> modu
 Please read and follow the instructions in the README.txt. You need to do this to get markers working. You will need at least the first one in the lists below.  
 
 You can download markers from <a href="http://www.dropbox.com">Dropbox</a>:  
+As tarballs:  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers.tar.gz">getlocations-markers.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-extra.tar.gz">getlocations-markers-extra.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-various.tar.gz">getlocations-markers-various.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-various-small.tar.gz">getlocations-markers-various-small.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-restaurants-bars.tar.gz">getlocations-markers-restaurants-bars.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-hairlines.tar.gz">getlocations-markers-hairlines.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-circular.tar.gz">getlocations-markers-circular.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-micons.tar.gz">getlocations-markers-micons.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-paddle.tar.gz">getlocations-markers-paddle.tar.gz</a>  
+These have the shadow integrated into the image, for use with the new google "Fresh" maptiles.  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-colors-with-shadows.tar.gz">getlocations-markers-colors-with-shadows.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-small-with-shadows.tar.gz">getlocations-markers-small-with-shadows.tar.gz</a>  
+These are from <a href="http://www.webiconset.com/map-icons/">webiconset.com</a>:  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-pins-24.tar.gz">getlocations-markers-webiconset-pins-24.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-pins-32.tar.gz">getlocations-markers-webiconset-pins-32.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-pins-48.tar.gz">getlocations-markers-webiconset-pins-48.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-pins-64.tar.gz">getlocations-markers-webiconset-pins-64.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-symbols-24.tar.gz">getlocations-markers-webiconset-symbols-24.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-symbols-48.tar.gz">getlocations-markers-webiconset-symbols-48.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-symbols-72.tar.gz">getlocations-markers-webiconset-symbols-72.tar.gz</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-maki.tar.gz">getlocations-markers-maki.tar.gz</a>  
+
+As zipfiles:  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers.zip">getlocations-markers.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-extra.zip">getlocations-markers-extra.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-various.zip">getlocations-markers-various.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-various-small.zip">getlocations-markers-various-small.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-restaurants-bars.zip">getlocations-markers-restaurants-bars.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-hairlines.zip">getlocations-markers-hairlines.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-circular.zip">getlocations-markers-circular.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-micons.zip">getlocations-markers-micons.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-paddle.zip">getlocations-markers-paddle.zip</a>  
+These have the shadow integrated into the image, for use with the new google "Fresh" maptiles.  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-colors-with-shadows.zip">getlocations-markers-colors-with-shadows.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-small-with-shadows.zip">getlocations-markers-small-with-shadows.zip</a>  
+These are from <a href="http://www.webiconset.com/map-icons/">webiconset.com</a>:  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-pins-24.zip">getlocations-markers-webiconset-pins-24.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-pins-32.zip">getlocations-markers-webiconset-pins-32.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-pins-48.zip">getlocations-markers-webiconset-pins-48.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-pins-64.zip">getlocations-markers-webiconset-pins-64.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-symbols-24.zip">getlocations-markers-webiconset-symbols-24.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-symbols-48.zip">getlocations-markers-webiconset-symbols-48.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-webiconset-symbols-72.zip">getlocations-markers-webiconset-symbols-72.zip</a>  
+<a href="https://dl.dropboxusercontent.com/u/41489105/Drupal/getlocations/getlocations-markers-maki.zip">getlocations-markers-maki.zip</a>  
+
+There are lots of icons at <a href="http://mapicons.nicolasmollet.com/">mapicons.nicolasmollet.com</a>
+
+You can use the tools at <a href="http://www.powerhut.co.uk/googlemaps/custom_markers.php">powerhut.co.uk</a> to provide you with information to make your own ini files and icon sets.
+
+The 6.x-2.x series supports Views 3 but is the same in all other respects.
+
 
