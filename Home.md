@@ -67,4 +67,20 @@ You can use the tools at <a href="http://www.powerhut.co.uk/googlemaps/custom_ma
 
 The 6.x-2.x series supports Views 3 but is the same in all other respects.
 
+Getlocations has the option to use the <a href="http://google-maps-utility-library-v3.googlecode.com/svn/trunk/infobubble/">Infobubble</a> and <a href="http://google-maps-utility-library-v3.googlecode.com/svn/trunk/markermanager/">Markermanager</a> or <a href="http://google-maps-utility-library-v3.googlecode.com/svn/tags/markerclustererplus/2.0.7/src/markerclusterer.js">MarkerClustererPlus</a> Javascript Libraries for Version 3 of Google maps. There are also options for how multiple markers are displayed and switches for <a href="https://developers.google.com/maps/documentation/javascript/reference#TrafficLayer">TrafficLayer</a>, <a href="https://developers.google.com/maps/documentation/javascript/reference#BicyclingLayer">BicyclingLayer</a>, <a href="https://developers.google.com/maps/documentation/javascript/reference#TransitLayer">TransitLayer</a>, and Transit Points and Points of Interest  styles. Administrators can add their own styles as well.
+Code from <a href="https://snazzymaps.com/">Snazzymaps</a> can be pasted in to the Styles area on the map settings form.
+
+Other features include:  
+<ul>
+<li>Configurable Infobubble styling</li>
+<li>Configurable Javascript paths for Infobubble, Markermanager and Markerclusterer</li>
+<li>Support for <a href="https://developers.google.com/maps/documentation/javascript/tutorial#api_key" title="Google maps API Version 3 key">Google maps API Version 3 key</a></li>
+<li>Support for multiple maps on a page</li>
+<li>Markers can be defined globally, per content type, per content instance or per item</li>
+<li>Marker action can be either click or mouseover, configurable globally or per map</li>
+<li>Automatic HTTPS support</li>
+<li>Maps can be displayed in a <a href="http://drupal.org/project/colorbox">Colorbox</a></li>
+<li>All output is fully themeable</li>
+<li><a href="http://drupal.org/project/views">Views</a> support for Getlocations Fields (see below) includes per item maps, All locations maps, Nearby location maps as well as lists with similar functions. Some views support exposed forms. Views developers will be able to create many other possibilities.
+</ul>
 
