@@ -143,11 +143,11 @@ Support for:
 <li>Support for <a href="http://drupal.org/project/jquery_colorpicker">jQuery Colorpicker</a></li>
 <li>Support for GeoJSON, see http://www.geojson.org/ for information about this format. See README.txt for instructions on installing the library</li>
 <li>Support for <a href="https://drupal.org/project/drush">Drush</a>. Drush users can install a basic set of markers with:  
-drush getlocations-markers  
+`drush getlocations-markers`  
 or the GeoJSON library with:  
-drush getlocations-geojson  
+`drush getlocations-geojson`  
 or the Leaflet library with:  
-drush getlocations-leaflet  
+`drush getlocations-leaflet`  
 </li>
 <li>Getlocations Fields has options for Phone, Mobile and Fax Entries.</li>
 <li>Getlocations Fields stores Latitude and Longitude as type Decimal (10,6) instead of type Float (normal).</li>
