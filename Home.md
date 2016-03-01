@@ -84,3 +84,25 @@ Other features include:
 <li><a href="http://drupal.org/project/views">Views</a> support for Getlocations Fields (see below) includes per item maps, All locations maps, Nearby location maps as well as lists with similar functions. Some views support exposed forms. Views developers will be able to create many other possibilities.
 </ul>
 
+The <strong>7.x series</strong> includes a submodule <strong>Getlocations Fields</strong> which can be used instead of location and location_node or location_cck.
+<strong>Getlocations Fields</strong> can add an address and map to these content types:
+<ul>
+  <li>node</li>
+  <li>user with or without <a href="http://drupal.org/project/profile2">profile2</a></li>
+  <li>term</li>
+  <li>comment</li>
+</ul>
+There can be more than one input map.
+
+If you need to attach a getlocations_fields instance to any other entity type you can try Getlocations-7.x-2.x which should support that.
+
+All geocoding is done clientside, before the page is submitted. There are two methods available, either with <a href="http://code.google.com/intl/en/apis/maps/documentation/javascript/places.html">Google Places Autocomplete</a> or without.
+
+The actual Geocoding can be either by Google (the default) or by OpenStreetMaps.
+
+Support for <a href="http://drupal.org/project/smart_ip">Smart IP</a> module. Do <strong>not</strong> enable the Smart IP submodule "Device Geolocation" as Getlocations already has this capability, just enable 'Provide Browser based geocoding option' in getlocations_fields/getlocations_search.
+
+If you need to do geocoding serverside there is a helper module <a href="https://www.drupal.org/project/getlocations_geocoder">Get Locations Geocoder</a> which will work with getlocations_fields, it provides a pre-save hook.
+
+The <a href="http://drupal.org/project/getdirections">Getdirections</a> module can use <strong>Getlocations Fields</strong> locations
+
