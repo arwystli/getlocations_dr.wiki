@@ -118,3 +118,82 @@ There are other submodules:
 <li><strong>Getlocations GPS</strong>, a module to provide browser supplied geolocation for mobile devices.</li>
 <li>There are modules to provide support for <a href="http://www.mapquest.com/">Mapquest</a>, <a href="http://cloudmade.com/solutions/portals">Cloudmade</a> and  <a href="https://www.mapbox.com/">Mapbox</a> maps.</li>
 </ul>
+
+Support for:
+<ul>
+<li>For best results use the supplied Getlocations_fields Module.</li>
+<li><a href="http://drupal.org/project/geofield">Geofield</a></li>
+<li><a href="http://drupal.org/project/addressfield">Addressfield</a></li>
+<li><a href="http://drupal.org/project/geolocation">Geolocation</a> (Drupal 7)</li>
+<li><a href="https://www.drupal.org/project/location">Location</a>
+<li>A solution to the 'duplicate markers' problem, see [#1551882]</li>
+<li>'Find current location' button for gps enabled devices</li>
+<li>Traffic, Bicycle, Transit, Panoramio and Weather Layers for maps</li>
+<li>Viewport bias option for Google Autocomplete</li>
+<li>Getlocations Search in a page, block or Colorbox</li>
+<li>Configurable Maps background color (D7 and D6)</li>
+<li>Support for the <a href="http://drupal.org/project/countries">Countries</a> module, the Getlocations Fields input form can be configured to only show certain Countries or Continents in the Country dropdown.</li>
+<li>Option to show a list of links that emulate clicking on a marker</li>
+<li>Maximum and Minimum zoom settings for the map</li>
+<li>Fullscreen option for the map</li>
+<li>Support for Polygons, Rectangles, Circles and Polylines. These can be global, per content type or per View</li>
+<li>Support for OpenStreetMap</li>
+<li>Support for KML layers</li>
+<li>Support for <a href="https://developers.google.com/maps/documentation/javascript/places">Google Places Search</a></li>
+<li>Support for <a href="http://drupal.org/project/jquery_colorpicker">jQuery Colorpicker</a></li>
+<li>Support for GeoJSON, see http://www.geojson.org/ for information about this format. See README.txt for instructions on installing the library</li>
+<li>Support for <a href="https://drupal.org/project/drush">Drush</a>. Drush users can install a basic set of markers with:  
+drush getlocations-markers  
+or the GeoJSON library with:  
+drush getlocations-geojson  
+or the Leaflet library with:  
+drush getlocations-leaflet  
+</li>
+<li>Getlocations Fields has options for Phone, Mobile and Fax Entries.</li>
+<li>Getlocations Fields stores Latitude and Longitude as type Decimal (10,6) instead of type Float (normal).</li>
+<li>Getlocations Search has an option to display the search accuracy as reported by Google Search and Geocode and Reset buttons</li>
+<li>The exposed form for Getlocations Views Distance filter has an option for a Google Autocomplete widget</li>
+<li>Support for <strong>Google Streetview</strong> in <strong>Getlocations Fields</strong>. Supports an overlay for maps with a single marker as on a node page. There is also a Views Style plugin for Streetview.</li>
+<li>Options to manipulate placement of map controls</li>
+<li>Support for <a href="http://leafletjs.com/">Leaflet</a> maps version 0.7.x. See the README in getlocations_leaflet submodule for details on how to fetch and enable the library. Getlocations_leaflet now supports maps and overlays from OpenStreetMap, Thunderforest, MapQuestOpen, Stamen, Esri, Acetate, OpenSeaMap, OpenWeatherMap and MapBox. Cloudmade has been moved to its own module as it is no longer free. These come from the leaflet-providers script, about 50 maps.
+Getlocations_leaflet supports the following plugins:
+<ul>
+<li><a href="https://github.com/Leaflet/Leaflet.markercluster">Markercluster</a></li>
+<li><a href="https://github.com/turban/Leaflet.Graticule">Graticule</a></li>
+<li><a href="http://kartena.github.com/Leaflet.Pancontrol/">Pancontrol</a></li>
+<li><a href="http://kartena.github.com/Leaflet.zoomslider/">Zoomslider</a></li>
+<li><a href="http://brunob.github.io/leaflet.fullscreen/">Fullscreen</a></li>
+<li><a href="https://github.com/lvoogdt/Leaflet.awesome-markers">Awesome Fonts markers</a></li>
+<li><a href="https://github.com/Norkart/Leaflet-MiniMap">MiniMap</a></li>
+<li><a href="https://github.com/ardhi/Leaflet.MousePosition">MousePosition</a></li>
+<li><a href="https://github.com/perliedman/leaflet-control-geocoder">Geocoder control</a> for Leaflet, this supports Nominatim, MapQuest and Bing search engines.</li>
+<li><a href="https://github.com/maximeh/leaflet.bouncemarker">BounceMarker</a></li>
+<li><a href="https://github.com/bbecquet/Leaflet.MagnifyingGlass">MagnifyingGlass</a></li>
+<li><a href="https://github.com/joergdietrich/Leaflet.Terminator">Terminator</a></li>
+<li><a href="https://github.com/heyman/leaflet-usermarker">UserMarker</a></li>
+</ul>
+See a <a href="http://test.arwystli.net/getlocations_leaflet_all" title="Getlocations Leaflet demo" target="_blank" >demo</a></li>
+<li>Some longstanding bugs have been fixed: Views exposed forms will  work with ajax and the "Add another item" button works with Getlocations_fields.</li>
+<li>The <a href="https://www.drupal.org/project/openlayers">Openlayers Module</a> can be used to display Getlocations_fields data, see a <a href="http://test.arwystli.net/openlayers_all" title="Openlayers demo" target="_blank" >demo</a> </li>
+<li>Export feature to enable import of getlocations markers into openlayers maps</li>
+<li>Support for node revisions.</li>
+<li>Marker and shape to distance filter for Google and Leaflet maps.</li>
+<li>Support for the OpenStreetMaps search facility provided by the <a href="https://github.com/geocoder-php/geocoder-js" title="geocoder-js library">geocoder-js library</a></li>
+<li>Support for OpenStreetMaps, OpenCycleMaps, Stamen and Esri maps, as well as allowing developers to add their own maps.</li>
+<li>The <a href="https://www.drupal.org/project/staticmap">Staticmap</a> module now supports Getlocations_fields, see [#1564394]</li>
+<li>Support for <a href="http://drupal.org/project/field_group">field_group</a> module's multipage, vertical tab, horizontal tab and accordion features, in Google and Leaflet maps.</li>
+<li>Added <a href="http://www.mapquest.com/">Mapquest</a> support, requires a <a href="http://developer.mapquest.com/web/info/account/app-keys">mapquest</a> license key</li>
+<li>Support for <a href="https://github.com/mlevans/leaflet-hash">leaflet-hash</a></li>
+<li>Added Getlocations_smartip module which provides <a href="http://drupal.org/project/smart_ip">Smart IP</a> module support to maps.</li>
+<li>Support for the <a href="https://www.drupal.org/project/token">Token</a> module, see [#2533122]</li>
+<li>Support for the <a href="https://map.what3words.com/">What3Words</a> service</li>
+<li>Added an option to retain the old Google maps controls, at least until August 2016. It can be found just below the default width and height settings on the config form.</li>
+</ul>
+
+<strong>Development for Drupal 7</strong> version:
+<ul>
+<li>Support for the Devel module's devel_generate feature.</li>
+<li>Updated Font-awesome to version 4.5.0</li>
+</ul>
+
+Development version 7.x-2.x is now available, this is <strong>not</strong> yet suitable for production. This version attempts to use the D7 Entity type concept which in principle should allow Getlocations to work with any Entity type. Needs testing but has all the features of 7.x-1.x.
